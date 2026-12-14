@@ -18,71 +18,96 @@ Criar links externos - permalinks
     <title>Permalinks</title>
     <style>
         * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
+            border: 0px;
+            margin: 0px;
+            padding: 10px;
         }
 
-        /* 
-        A propriedade box-sizing: border-box, facilita a 
-        criação de layouts responsivos. Por padrão, o CSS usa o 
-        modelo content-box para calcular as dimensões dos elementos 
-        e tornar o dimensionamento dos elementos mais previsível. 
-        Esse recurso * {} é conhecido como CSS Reset 
-        (ou parte de uma estratégia de reset).
-        */
-
-        body {
+        header {
+            text-align: right;
+            font-family:Arial, Helvetica, sans-serif;
+            font-size: 20px;
+        }
+        h1,
+        h2 {
             font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
-            background-color: #f4f4f4;
-            color: #333;
-            padding: 20px;
-        }
-
-        figure {
-            text-align: center;
-            margin-bottom: 20px;
-        }
-
-        h1, h2 {
-            color: #444;
-            margin-bottom: 10px;
+            color: #0000ff
         }
 
         p {
-            margin-bottom: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            color: #363636;
+            text-align: justify
+        }
+
+        img {
+            width: 10%;
+            height: 10%;
+        }
+
+        #imagemcss {
+            background-color: #a9a9a9;
+            text-align: center;            
+        }
+
+        .rodape {
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 20px;
+            background-color: #a9a9a9;
+            text-align: center;
+            color: #0000ff
         }
     </style>
 </head>
 
 <body>
 
-    <figure>
+    <header>
+        Acesse: 
+        <a href="https://www.w3schools.com/css/" target="_blank">Sobre o CSS</a>
+    </header>
+
+    <figure id="imagemcss">
         <img src="image/projeto03.png" alt="imagem permalinks" width="150" height="150">
     </figure>
 
     <h1>O QUE É O CSS?</h1>
 
-    <p>CSS ou <b>Folha de Estilo em Cascata</b> é usado para estilizar os elementos da página <b>HTML</b>. O CSS faz a decoração da
-    página, tornando-a mais amigável para o usuário final. Com o CSS é possível alterar a cor do texto, a cor de fundo
-    da página, o espaçamento entre os parágrafos, etc. Além disso o CSS permite decorar elementos como tabelas, grids,
-    entre outros.</p>
+    <p>CSS ou <b>Folha de Estilo em Cascata</b> é usado para estilizar os elementos da página <b>HTML</b>. O CSS faz a
+        decoração da
+        página, tornando-a mais amigável para o usuário final. Com o CSS é possível alterar a cor do texto, a cor de
+        fundo
+        da página, o espaçamento entre os parágrafos, etc. Além disso o CSS permite decorar elementos como tabelas,
+        grids,
+        entre outros.</p>
 
     <h2>QUEM DESENVOLVEU O CSS?</h2>
 
-    <p>CSS é uma tecnologia desenvolvida pela W3C (<i><u>World Wide Web Consortium</u></i>) em 1996. CSS é uma linguagem de estilo e
-    não uma linguagem de programação como JavaScript ou PHP e é de fácil aprendizado. Há uma forte relação entre a
-    linguagem HTML e o CSS. O HTML é uma linguagem de marcação, e é a base dos sites da WEB, o CSS é focado na estética
-    de um site.</p>
+    <p>CSS é uma tecnologia desenvolvida pela W3C (<i><u>World Wide Web Consortium</u></i>) em 1996. CSS é uma linguagem
+        de estilo e
+        não uma linguagem de programação como JavaScript ou PHP e é de fácil aprendizado. Há uma forte relação entre a
+        linguagem HTML e o CSS. O HTML é uma linguagem de marcação, e é a base dos sites da WEB, o CSS é focado na
+        estética
+        de um site.</p>
 
     <h2>LINKS EXTERNOS</h2>
 
-    <p>Os links eternos (ou <b>PERMALINKS</b>, em inglês) são úteis e amigáveis para os mecanismos de busca SEO (Search Engine
-    Optimization), usando permalinks o desenvolvedor aumenta a relevância da página para buscas relacionadas, melhorando
-    também a experiência do usuário e o desempenho nos mecanismos de busca. <u>URLs permanentes</u> bem planejadas, torna-se
-    mais fácil gerenciar e atualizar conteúdo sem precisar alterar links existentes, sem contar que, evita problemas de
-    redirecionamento e links quebrados ao reorganizar a estrutura do site.</p>
+    <p>Os links eternos (ou <b>PERMALINKS</b>, em inglês) são úteis e amigáveis para os mecanismos de busca SEO (Search
+        Engine
+        Optimization), usando permalinks o desenvolvedor aumenta a relevância da página para buscas relacionadas,
+        melhorando
+        também a experiência do usuário e o desempenho nos mecanismos de busca. <u>URLs permanentes</u> bem planejadas,
+        torna-se
+        mais fácil gerenciar e atualizar conteúdo sem precisar alterar links existentes, sem contar que, evita problemas
+        de
+        redirecionamento e links quebrados ao reorganizar a estrutura do site.</p>
+
+    <footer>
+        <p class="rodape">TRABALHANDO COM CSS</p>
+        <p class="rodape">Folhas de estilo</p>
+    </footer>
+
 </body>
 
 </html>
